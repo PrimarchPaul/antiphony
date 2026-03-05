@@ -52,8 +52,5 @@ pids
 *.seed
 *.pid.lock
 
-# ignore node_modules anywhere (nested folders like account/node_modules)
-node_modules/
-
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
